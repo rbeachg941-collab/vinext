@@ -13,7 +13,7 @@
   "dependencies": {
     "@cloudflare/vite-plugin": "catalog:",
     "@vinext/cloudflare": "workspace:*",
-    "i18next": "^24.2.3",
+    "i18next": "^26.3.4",
     "react": "catalog:",
     "react-dom": "catalog:",
     "react-i18next": "^15.7.4",
